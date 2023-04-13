@@ -1,9 +1,10 @@
 
 # Zelp Proposal
+
 [Zelp Heroku] () {this link doesn't work yet :) }
 
 + [MVP List](MVP-List)
-2. [Schema](Database-Schema)
-3. [Sample State](Sample-State)
-4. [Frontend Routes and Components](Frontend-Routes-and-Components)
-5. [Backend Routes](Backend-Routes)
++ [Schema](Database-Schema)
++ [Sample State](Sample-State)
++ [Frontend Routes and Components](Frontend-Routes-and-Components)
++ [Backend Routes](Backend-Routes)
