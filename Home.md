@@ -6,4 +6,4 @@
 2. [Schema](Database-Schema)
 3. [Sample State](Sample-State)
 4. [Frontend Routes and Components](Frontend-Routes-and-Components)
-5. [Backend Routes] (Backend-Routes)
+5. [Backend Routes](Backend-Routes)
