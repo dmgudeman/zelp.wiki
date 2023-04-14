@@ -16,20 +16,51 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 
-## `users`
+## `businesses`
+| column name       | data type | details                   |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | bigint    | not null, primary key          |
+| `name`            | string    | not null, indexed, unique      | 
+| `type_id`         | integer   | not null, foreign key          | 
+| `address`         | string    | not null                       | 
+| `phone`           | string    | not null, unique               | 
+| `email`           | string    | not null, unique               | 
+| `website`         | string    | not null, unique               | 
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ index on `name, unique: true`
++ `business_id` references `businesses`
+
+## `business_types`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-| `email`           | string    | not null, indexed, unique |         
-| `password_digest` | string    | not null                  |
-| `session_token`   | string    | not null, indexed, unique |
-| `first_name`      | string    | not null                  |
-| `last_name`       | string    | not null                  |
+| `name`            | string    | not null, indexed, unique | 
+| `type`            | string    | not null, indexed, unique |                | 
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `email, unique: true`
-+ index on `session_token, unique: true`
++ index on `name, unique: true`
++ index on `type, unique: true`
+
+## `comments`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | bigint    | not null, primary key          |
+| `body`               | string    | not null                       |
+| `author_id`          | integer   | not null, indexed, foreign key |
+| `business_id`        | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `author_id` references `users`
++ `business_id` references `businesses`
++ `index on `author_id`
++ `index on `business_id`
++ `belongs_to business`
++ `belongs_to author`
+
 
 
 
