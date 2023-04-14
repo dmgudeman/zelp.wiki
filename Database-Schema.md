@@ -15,7 +15,7 @@
 
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ note: may add addresses, phone 
++ note: may add addresses, phone, not sure how granular to be with this data
 
 ## `businesses`
 | column name       | data type | details                   |
