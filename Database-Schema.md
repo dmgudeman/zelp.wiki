@@ -32,6 +32,8 @@
 + index on `name, unique: true`
 + has_one `type`
 + this is to define which business types can be filtered
++ not certain how to deal with addresses at this point
++ especially if needs to interface with google maps
 
 
 ## `business_types`
