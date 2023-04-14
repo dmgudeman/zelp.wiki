@@ -30,7 +30,9 @@
 | `updated_at`      | datetime  | not null                       |
 
 + index on `name, unique: true`
-+ `business_id` references `businesses`
++ has_one `type`
++ this is to define which business types can be filtered
+
 
 ## `business_types`
 | column name       | data type | details                   |
@@ -48,16 +50,16 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
-| `body`               | string    | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
+| `body`               | text      | not null                       |
 | `business_id`        | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `author_id` references `users`
 + `business_id` references `businesses`
-+ `index on `author_id`
-+ `index on `business_id`
++  index on `author_id`
++  index on `business_id`
 + `belongs_to business`
 + `belongs_to author`
 
