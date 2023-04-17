@@ -3,7 +3,7 @@
     entities: {
         users: {},
         businesses: {},
-        business_types: {},
+        businessTypes: {},
         comments: {}
      },
      session: {
