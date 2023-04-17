@@ -1,7 +1,15 @@
 ```
 {
     entities: {
-        users: {},
+        users: {
+            1: {
+                 id: 1,
+                 name: "John Doe",
+                 email
+              
+                 
+}
+},
         businesses: {},
         businessTypes: {},
         comments: {}
