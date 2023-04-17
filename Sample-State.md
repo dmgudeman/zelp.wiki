@@ -5,12 +5,19 @@
             1: {
                  id: 1,
                  name: "John Doe",
-                 email
-              
-                 
-}
-},
-        businesses: {},
+                 email: "johndoe@gmail.com,                       
+               }
+        },
+        businesses: {
+             1: {
+                  id: 1,
+                  name: "IHOP",
+                  typeId: 1,
+                  address: "1234 Central Blvd., San Jose, CA, 94306"
+                  phone: "555-555-5555"
+                  email: "ihop@gmail.com"
+                  website: "https://ihop.com"
+               },
         businessTypes: {},
         comments: {}
      },
