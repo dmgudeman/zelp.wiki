@@ -41,9 +41,9 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
 | `type`            | string    | not null, indexed, unique |  
-| `sub_type_id`.    | bigint.   | not null, indexed, unique |
-| `sub_type`.       | string.   | not null, indexed, unique | 
-| `cost`.           | string.   | not null.                 |
+| `sub_type_id`.    | bigint    | not null, indexed, unique |
+| `sub_type`        | string    | not null, indexed, unique | 
+| `cost`            | string    | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
