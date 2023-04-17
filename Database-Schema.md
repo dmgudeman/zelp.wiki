@@ -50,6 +50,7 @@
 + index on `type, unique: true`
 + index on `type, unique: true`
 + index on `sub_type, unique: true`
++ question about the best way to integrate sub_type, another table?
 
 ## `comments`
 | column name          | data type | details                        |
