@@ -7,7 +7,7 @@
                  name: "John Doe",
                  email: "johndoe@gmail.com,                       
                }
-        },
+           },
         businesses: {
              1: {
                   id: 1,
@@ -18,6 +18,7 @@
                   email: "ihop@gmail.com"
                   website: "https://ihop.com"
                },
+           },
         businessTypes: {
               1: {
                   id: 1,
@@ -27,8 +28,14 @@
                   cost: "$"
                 }
 
-},
-        comments: {}
+           },
+        comments: {
+              1: {
+                  id: 1,
+                  author_id: 1,
+                  business_id: 1,
+                  body: "IHOP has good pancakes"
+              }
      },
      session: {
         currentUser: 1
