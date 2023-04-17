@@ -41,14 +41,15 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-| `name`            | string    | not null, indexed, unique | 
 | `type`            | string    | not null, indexed, unique |  
+| `sub_type_id`.    | bigint.   | not null, indexed, unique |
 | `sub_type`.       | string.   | not null, indexed, unique | 
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `name, unique: true`
 + index on `type, unique: true`
++ index on `type, unique: true`
++ index on `sub_type, unique: true`
 
 ## `comments`
 | column name          | data type | details                        |
