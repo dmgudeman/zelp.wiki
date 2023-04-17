@@ -18,7 +18,16 @@
                   email: "ihop@gmail.com"
                   website: "https://ihop.com"
                },
-        businessTypes: {},
+        businessTypes: {
+              1: {
+                  id: 1,
+                  type: "Restaurant",
+                  subTypeId: 3,
+                  subType: "American Cuisine",
+                  cost: "$"
+                }
+
+},
         comments: {}
      },
      session: {
