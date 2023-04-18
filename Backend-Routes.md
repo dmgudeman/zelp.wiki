@@ -2,5 +2,9 @@
 
 ## HTML
 
-`GET/` - `StaticPagesConroller#FrontendIndex`
+`GET/` - `StaticPagesController#FrontendIndex` 
 ---
+
+## API Endpoints
+---
+`# users`
