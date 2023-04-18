@@ -3,3 +3,4 @@
 ## HTML
 
 `GET/` - `StaticPagesConroller#FrontendIndex`
+---
