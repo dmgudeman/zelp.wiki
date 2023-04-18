@@ -41,7 +41,7 @@
         currentUser: 1
      },
      ui: {
-        modalOpen: true
+        current_location: "Sunnyvale, CA"
      },
      errors: {
         userErrors: [],
