@@ -7,4 +7,4 @@
 
 ## API Endpoints
 ---
-`# users`
+# `users`
