@@ -5,7 +5,7 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/businesses`
+* `/businesses/:typeId`
   * `BusinessList`
      * `BusinessListItem`
 * `/businesses/:busId`
