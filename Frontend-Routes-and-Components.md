@@ -7,9 +7,14 @@
   * `SessionForm`
 * `/businesses`
   * `BusinessList`
-* `/review`
+     * `BusinessListItem`
+* `/businesses/:busId`
+    * `Business`
+        * `Profile`
+        * `Reviews`
+* `/businesses/:busId/review`
   * `CreateReview`
-* `/review/:id`
+* `/businesses/:busId/review/:revId`
   * `EditReview`
 * `/directions`
   * `Directions`
