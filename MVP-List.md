@@ -10,7 +10,7 @@
 ### 3. Business Page (4/27, 2 days)
   + Logged in users can visit a chosen business page
   + Page has an active link to map
-  + Has a carousel picture of different types of buinesses
+  + Has a carousel picture of different types of businesses
   + Shows contact data
   + Shows average review
 
