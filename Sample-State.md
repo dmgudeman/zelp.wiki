@@ -29,7 +29,7 @@
                 }
 
            },
-        comments: {
+        reviews: {
               1: {
                   id: 1,
                   author_id: 1,
