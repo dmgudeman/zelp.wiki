@@ -9,6 +9,8 @@
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `name`            | string    | not null                  |
+| `lat`             | float     | not null                  | 
+| `lng`             | float     | not null                  | 
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
