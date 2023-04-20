@@ -8,7 +8,6 @@
 ## API Endpoints
 ---
 `users`
-* `GET /api/users` - returns user information for displaying comments
 * `POST /api/users` - for sign up
 
 `session`
@@ -17,11 +16,11 @@
 * `DELETE /api/session` - log out
 
 `comments`
-* `GET /api/comments` - returns comments relevant to either user or restaurant
-* `GET /api/comments/:id` - returns specific comment
-* `POST /api/comments` - create a comment
-* `PATCH /api/comments/:id` - edit comment
-* `DELETE /api/comments/:id` - delete comment
+* `GET /api/reviews` - returns reviews relevant to either user or restaurant
+* `GET /api/reviews/:id` - returns specific review
+* `POST /api/reviews` - create a review
+* `PATCH /api/reviews/:id` - edit review
+* `DELETE /api/reviews/:id` - delete review
 
 `business`
 * `GET /api/business` - returns information for index page of app
