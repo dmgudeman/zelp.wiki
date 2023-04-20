@@ -52,7 +52,7 @@
 + index on `sub_type, unique: true`
 + question about the best way to integrate sub_type, another table?
 
-## `comments`
+## `reviews`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
