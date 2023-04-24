@@ -9,8 +9,6 @@
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `name`            | string    | not null                  |
-| `lat`             | float     | not null                  | 
-| `lng`             | float     | not null                  | 
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -23,36 +21,39 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
 | `name`            | string    | not null, indexed, unique      | 
-| `type_id`         | integer   | not null, foreign key          | 
 | `address`         | string    | not null                       | 
 | `phone`           | string    | not null, unique               | 
 | `email`           | string    | not null, unique               | 
 | `website`         | string    | not null, unique               | 
+| `cost`            | string    | not null                       |
+| `lat`             | float     | not null                       | 
+| `lng`             | float     | not null                       | 
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + index on `name, unique: true`
-+ has_one `type`
-+ note: TYPE is to define which business types can be filtered
-+ note: not certain how to deal with ADDRESSES at this point
-+ especially if needs to interface with google maps
++ has_many_tags
 
-
-## `business_types`
+## `tags`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-| `type`            | string    | not null, indexed, unique |  
-| `sub_type_id`.    | bigint    | not null, indexed, unique |
-| `sub_type`        | string    | not null, indexed, unique | 
-| `cost`            | string    | not null                  |
+| `tag`             | string    | not null, indexed, unique |  
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
++ index on `tag, unique: true`
++ has_many_businesses
 
-+ index on `type, unique: true`
-+ index on `type, unique: true`
-+ index on `sub_type, unique: true`
-+ question about the best way to integrate sub_type, another table?
+## `businesses_tags`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | bigint    | not null, primary key     |
+| `business_id`     | bigint    | not null, foreign_key     |  
+| `tag_id`          | bigint    | not null, foreign_key     |  
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
++ index on `business_id`
++ index on `tag_id`
 
 ## `reviews`
 | column name          | data type | details                        |
