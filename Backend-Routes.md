@@ -15,7 +15,7 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-`comments`
+`reviews`
 * `GET /api/reviews` - returns reviews relevant to either user or restaurant
 * `GET /api/reviews/:id` - returns specific review
 * `POST /api/reviews` - create a review
