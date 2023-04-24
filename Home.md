@@ -1,5 +1,6 @@
 
-# Zelp Proposal
+# Zelp 
+## Welcome be prepared to connect to goods and sevices!
 
 [Zelp Heroku] () {this link doesn't work yet :) }
 
