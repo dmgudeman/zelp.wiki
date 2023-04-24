@@ -32,8 +32,8 @@
         reviews: {
               1: {
                   id: 1,
-                  author_id: 1,
-                  business_id: 1,
+                  authorId: 1,
+                  businessId: 1,
                   body: "IHOP has good pancakes"
               }
      },
@@ -41,7 +41,7 @@
         currentUser: 1
      },
      ui: {
-        current_location: "Sunnyvale, CA"
+        currentLocation: "Sunnyvale, CA"
      },
      errors: {
         userErrors: [],
