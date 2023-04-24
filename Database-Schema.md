@@ -61,7 +61,8 @@
 | `id`                 | bigint    | not null, primary key          |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `business_id`        | integer   | not null, indexed, foreign key |
-| `body`               | text      | not null                       |
+| `rating`             | integer   | not null                       |
+| `body`               | text      |                                |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
