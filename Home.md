@@ -1,6 +1,6 @@
 
-# Zelp 
-## Welcome be prepared to connect to goods and sevices!
+# Welcome to Zelp 
+## Prepare to be connected to goods and services!
 
 [Zelp Heroku] () {this link doesn't work yet :) }
 
