@@ -72,6 +72,7 @@
 +  index on `business_id`
 + `belongs_to business`
 + `belongs_to author`
++ the `rating` is not null but the `review` text can be left blank
 
 
 
