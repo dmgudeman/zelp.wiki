@@ -1,20 +1,19 @@
 
 * `/`
-  * `Splash`
+  * `Home`
 * `/login`
-  * `SessionForm`
+  * `LoginForm`
 * `/signup`
-  * `SessionForm`
-* `/businesses/:typeId`
-  * `BusinessList`
-     * `BusinessListItem`
+  * `SignupForm`
+* `/businesses`
+  * `BusinessIndex`
+     * `ReviewsDisplay`
 * `/businesses/:busId`
-    * `Business`
+    * `BusinessShow`
         * `Profile`
         * `Reviews`
-* `/businesses/:busId/review`
-  * `CreateReview`
-* `/businesses/:busId/review/:revId`
+* `/reviewsNew/:busId`
+  * `ReviewNew`
+* `/reviews/:revId`
   * `EditReview`
-* `/directions`
-  * `Directions`
+
