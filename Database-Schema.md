@@ -20,19 +20,20 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `name`            | string    | not null, indexed, unique      | 
+| `name`            | string    | not null, indexed.             | 
 | `address`         | string    | not null                       | 
-| `phone`           | string    | not null, unique               | 
-| `email`           | string    | not null, unique               | 
-| `website`         | string    | not null, unique               | 
+| `phone`           | string    | unique                         | 
+| `email`           | string    | unique                         | 
+| `website`         | string    | unique                         | 
 | `cost`            | string    | not null                       |
-| `lat`             | float     | not null                       | 
-| `lng`             | float     | not null                       | 
+| `latlng`          | json      | not null                       | 
+| `hours`           | json      | not null                       | 
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ index on `name, unique: true`
-+ has_many_tags
++ index on `name`
++ has_many_business_tags
++ has_many_tags_through_business_tags
 
 ## `tags`
 | column name       | data type | details                   |
@@ -44,7 +45,7 @@
 + index on `tag, unique: true`
 + has_many_businesses
 
-## `businesses_tags`
+## `business_tags`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
@@ -54,6 +55,8 @@
 | `updated_at`      | datetime  | not null                  |
 + index on `business_id`
 + index on `tag_id`
++ belongs_to_business
++ belongs_to_tag
 
 ## `reviews`
 | column name          | data type | details                        |
