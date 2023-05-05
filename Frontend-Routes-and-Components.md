@@ -7,11 +7,10 @@
   * `SignupForm`
 * `/businesses`
   * `BusinessIndex`
-     * `ReviewsDisplay`
 * `/businesses/:busId`
     * `BusinessShow`
-        * `Profile`
-        * `Reviews`
+        * `BusinessDisplay`
+        * `ReviewsDisplay`
 * `/reviewsNew/:busId`
   * `ReviewNew`
 * `/reviews/:revId`
