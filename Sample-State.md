@@ -12,11 +12,13 @@
              1: {
                   id: 1,
                   name: "IHOP",
-                  typeId: 1,
-                  address: "1234 Central Blvd., San Jose, CA, 94306"
-                  phone: "555-555-5555"
-                  email: "ihop@gmail.com"
-                  website: "https://ihop.com"
+                  address: "1234 Central Blvd., San Jose, CA, 94306",
+                  phone: "555-555-5555",
+                  cost: '$$',
+                  website: "https://ihop.com",
+                  latlng:  "{\"lat\":34.07659670841554,\"lng\":-118.37635411303434}",
+                  hours:
+                  
                },
            },
         businessTypes: {
