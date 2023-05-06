@@ -4,8 +4,8 @@
         users: {
             1: {
                  id: 1,
-                 name: "John Doe",
-                 email: "johndoe@gmail.com,                       
+                 name: "Til Lindeman",
+                 email: "tillindeman@gmail.com,                       
                }
            },
         businesses: {
