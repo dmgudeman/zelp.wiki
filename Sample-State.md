@@ -36,13 +36,11 @@
                   
                },
            },
-        businessTypes: {
+        tags: {
               1: {
                   id: 1,
                   type: "Restaurant",
-                  subTypeId: 3,
-                  subType: "American Cuisine",
-                  cost: "$"
+                  
                 }
 
            },
