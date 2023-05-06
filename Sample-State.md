@@ -24,7 +24,15 @@
                              4 : "https://this.s3.us-west-1.amazonaws.com/k4vm7bj...
                            ]
 
-                  hours:
+                  hours: {
+                             "Mon": { "time": '10:00 AM - 7:00 PM' }, 
+                             "Tue": { "time": '10:00 AM - 7:00 PM' },
+                             "Wed": { "time": '10:00 AM - 7:00 PM' }, 
+                             "Thu": { "time": '10:00 AM - 7:00 PM' }, 
+                             "Fri": { "time": '10:00 AM - 7:00 PM' }, 
+                             "Sat": { "time": '10:00 AM - 7:00 PM' }, 
+                             "Sun": { "time": '11:00 AM - 6:00 PM' }
+                         }
                   
                },
            },
