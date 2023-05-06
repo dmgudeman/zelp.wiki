@@ -12,7 +12,7 @@
              1: {
                   id: 1,
                   name: "IHOP",
-                  address: "1234 Central Blvd., San Jose, CA, 94306",
+                  address: "1234 Central Blvd., San Francisco, CA, 94306",
                   phone: "555-555-5555",
                   cost: '$$',
                   website: "https://ihop.com",
